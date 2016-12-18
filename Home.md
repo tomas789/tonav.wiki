@@ -16,11 +16,26 @@ In this work they analyze observability properties of MSKCF and propose few chan
 
 July 2012: [Optimization-based Estimator Design for Vision-aided Inertial Navigation](http://www.roboticsproceedings.org/rss08/p31.html)
 
+2013: [3-D Motion Estimation and Online Temporal Calibration for Camera-IMU Systems](http://www.ee.ucr.edu/~mourikis/papers/Li2013ICRA.pdf) Probably first paper presenting camera-to-IMU time offset self-calibration. Not completely sure. 
+
 May 2013: [Real-time Motion Tracking on a Cellphone using Inertial Sensing and a Rolling-Shutter Camera](http://www.ee.ucr.edu/~mourikis/papers/Li2013ICRA_b.pdf) 
 This paper brings rolling shutter camera in. Paper itself is well written and authors reported very significant improvements in terms of accuracy. They reported localization error of 0.58% and 0.8% of total traveled distance using smartphone(!).
+
+2014: [Online Temporal Calibration for Camera-IMU Systems: Theory and Algorithms](http://www.ee.ucr.edu/~mourikis/papers/Li2014IJRR_timing.pdf)
 
 June 2014: [High-fidelity Sensor Modeling and Self-Calibration in Vision-aided Inertial Navigation](http://www.ee.ucr.edu/~mourikis/papers/Li2014ICRA.pdf)
 Features a lot of self-calibration things. Namely self calibration of IMU biases, misalignment and scale factors of the IMU sensors, acceleration dependence (typically called g-sensitivity) of the gyroscope measurements, camera-to-IMU spatial configuration, camera intrinsic parameters including lens distortion, image readout time of the rolling shutter camera and the time offset between the timestamps of the camera and the IMU. This paper is really nice and makes MSKCF much more user-friendly. You want definitely all the things included here.
 
-Aug 2014: [Monocular Visual Inertial Odometry on a Mobile Device](https://vision.in.tum.de/_media/spezial/bib/shelley14msc.pdf)
+Aug 2014: [Monocular Visual Inertial Odometry on a Mobile Device](https://vision.in.tum.de/_media/spezial/bib/shelley14msc.pdf) [Youtube](https://www.youtube.com/watch?v=Xrq56SZONvo)
 This is very nice work Michael Andrew Shelley's Master's thesis. I use it a lot when implementing Tonav. For me his biggest added value is derivations of all the Jacobians and other things. It is very error prone and Michael did a great work. 
+
+Works from other authors
+
+Joan Solà, [Course on SLAM](http://www.iri.upc.edu/people/jsola/JoanSola/objectes/toolbox/courseSLAM.pdf) 
+Nice introduction to SLAM. In general, I've found those papers from Joan Solà very useful.
+
+Joan Solà, [Quaternion kinematics for the error-state KF](http://www.iri.upc.edu/people/jsola/JoanSola/objectes/notes/kinematics.pdf)
+Best quaternion overview I've ever seen. He describes quaternions itself, operations with them, time derivatives and integrations, different notations (very important!) and ES-KF. I'm using this a lot.
+
+Lee E Clement, Valentin Peretroukhin, Jacob Lambert, and Jonathan Kelly, [The Battle for Filter Supremacy](http://leeclem.net/assets/docs/crv2015_battle_paper.pdf) [slides](http://leeclem.net/assets/docs/crv2015_battle_slides.pdf) [GitHub](https://github.com/utiasSTARS/msckf-swf-comparison)
+Nice paper comparing SWF and MSKCF. Great thing is author gave his source codes public at Github. In fact, this is the only public implementation of MSKCF I'm aware of. 
