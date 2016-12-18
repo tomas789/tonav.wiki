@@ -39,3 +39,6 @@ Best quaternion overview I've ever seen. He describes quaternions itself, operat
 
 Lee E Clement, Valentin Peretroukhin, Jacob Lambert, and Jonathan Kelly, [The Battle for Filter Supremacy](http://leeclem.net/assets/docs/crv2015_battle_paper.pdf) [slides](http://leeclem.net/assets/docs/crv2015_battle_slides.pdf) [GitHub](https://github.com/utiasSTARS/msckf-swf-comparison)
 Nice paper comparing SWF and MSKCF. Great thing is author gave his source codes public at Github. In fact, this is the only public implementation of MSKCF I'm aware of. 
+
+Faust Terrado González, [Visual Inertial Odometry for Mobile Robotics](http://upcommons.upc.edu/bitstream/handle/2099.1/26213/103146.pdf?sequence=1)
+I have only scanned it. It is implementation of one of the earlier versions of MSKCF. Author describes some parts in more details.
